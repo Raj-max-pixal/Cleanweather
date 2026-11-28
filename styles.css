@@ -2,3 +2,7 @@
 
 /* Clear focus and choice feedback */
 :focus-visible{outline:3px solid #256b55;outline-offset:3px}.card-impact{font-size:10px;line-height:1.55;color:#53665c;margin:8px 0 10px}.card-impact strong{color:#284f3d}.choice-button{border:1px solid #cbd9cb;background:#f5f8f2;color:#285a44;border-radius:7px;padding:8px 10px;font:700 10px system-ui,-apple-system,'Segoe UI',sans-serif;cursor:pointer;transition:background-color .15s,border-color .15s}.choice-button:hover{background:#e8f0e6;border-color:#91ad96}.choice-button[aria-pressed=true]{background:#235d4a;border-color:#235d4a;color:white}.choice-button:active{transform:scale(.98)}@media(prefers-reduced-motion:reduce){.choice-button:active{transform:none}}
+
+.data-source{display:block;margin-top:7px;font-size:8px;line-height:1.45;color:#89958e}.privacy-note{margin-top:5px!important;font-size:9px!important;color:#697a70!important}.question-form button:disabled{opacity:.65;cursor:wait}.air-index .index-value{min-width:50px}
+
+.data-source a{color:inherit;text-decoration:underline;text-underline-offset:2px}
